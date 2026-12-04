@@ -26,7 +26,7 @@ const form = reactive({
 
 onMounted(() => {
   const renderCaptcha = () => {
-    const grecaptcha = (window as any).grecaptcha
+const grecaptcha = (window as any).grecaptcha?.enterprise
     if (grecaptcha && grecaptcha.render && captchaContainer.value) {
       grecaptcha.render(captchaContainer.value, {
         sitekey: RECAPTCHA_SITE_KEY,
@@ -86,7 +86,7 @@ const handleSubmit = async () => {
       form.subject = ''
       form.message = ''
       captchaToken.value = ''
-      ;(window as any).grecaptcha?.reset()
+    ;(window as any).grecaptcha?.enterprise?.reset()
     } else {
       errorMsg.value = 'Something went wrong. Please try again.'
     }
