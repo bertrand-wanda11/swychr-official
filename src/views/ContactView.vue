@@ -6,7 +6,7 @@ useReveal()
 
 const RECAPTCHA_SITE_KEY =
   window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
-    ? '6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI'
+    ? '6LehpSsuAAAAAEclTd_NesuZCevzqMMnSgdw6q_q'
     : '6LehpSsuAAAAAEcITd_NesuZCevzqMMnSgdw6q_q'
 const captchaContainer = ref<HTMLElement | null>(null)
 const captchaToken = ref('')
