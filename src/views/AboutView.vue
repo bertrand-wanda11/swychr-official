@@ -173,13 +173,15 @@ useReveal()
 
 .fnd {
   display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 56px;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 64px;
   align-items: center;
 }
 
 .ph2 {
   position: relative;
+  max-width: 340px;
+  justify-self: center;
 }
 
 .ph2 img {
@@ -196,10 +198,11 @@ useReveal()
 .ph2::before {
   content: '';
   position: absolute;
-  inset: 18px -18px -18px 18px;
+  inset: 18px 18px -18px -18px;
   border-radius: 32px;
-  background: linear-gradient(135deg, #8312aa, var(--gold));
+  background: linear-gradient(135deg, #8312ae, var(--gold));
   animation: dr 14s ease-in-out infinite;
+  transform-origin: center;
 }
 
 .qm {
