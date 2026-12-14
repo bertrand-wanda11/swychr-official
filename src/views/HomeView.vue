@@ -115,8 +115,14 @@ const comparisonRows = [
               Get it on
               <b>Android · Google Play</b>
             </a>
-            <div class="qr" title="Scan to download" aria-hidden="true"></div>
+          <a class="qr-wrap" href="#download" title="Scan to download SwyChr">
+            <img
+              class="qr"
+              src="/images/qr-download.svg"
+              alt="Scan QR code to download the SwyChr app"
+            />
             <small class="qr-text">Scan to download</small>
+          </a>
           </div>
 
           <div class="proof rv" style="--i: 4">
@@ -347,12 +353,24 @@ const comparisonRows = [
   font-size: 15px;
 }
 
+.qr-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
 .qr {
-  width: 54px;
-  height: 54px;
-  border-radius: 10px;
-  border: 3px solid #fff;
-  background: repeating-conic-gradient(#27053a 0 25%, #fff 0 50%) 0 0 / 12px 12px;
+  width: 76px;
+  height: 76px;
+  padding: 6px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-radius: 12px;
+  display: block;
+  object-fit: contain;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
 .proof {
