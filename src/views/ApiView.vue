@@ -20,7 +20,7 @@ const apiFeatures = [
         <p class="eb rv">Developers</p>
         <h1 class="rv">Build on <span class="g">SwychConnect</span></h1>
         <p class="lead rv">
-          Plug Swychr’s wallets, cards, virtual accounts and local rails into your own product
+          Plug SwyChr’s wallets, cards, virtual accounts and local rails into your own product
           through one API.
         </p>
         <RouterLink class="btn p rv" to="/contact">Request access</RouterLink>

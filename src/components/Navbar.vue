@@ -38,8 +38,8 @@ const handleGetApp = () => {
   <header class="site-header">
     <div class="w nav">
       <RouterLink class="logo" to="/" @click="closeMobile">
-        <img class="lp" alt="Swychr" src="/images/logo-purple.png" />
-        <img class="lw" alt="Swychr" src="/images/logo-white.png" />
+        <img class="lp" alt="SwyChr" src="/images/logo-purple.png" />
+        <img class="lw" alt="SwyChr" src="/images/logo-white.png" />
       </RouterLink>
 
       <nav class="links" aria-label="Primary Navigation">
@@ -66,7 +66,7 @@ const handleGetApp = () => {
       </button>
     </div>
 
-    <!-- Mobile Menu -->
+
     <div v-if="mobileOpen" class="mobile-menu">
       <div class="w mobile-menu-inner">
         <RouterLink

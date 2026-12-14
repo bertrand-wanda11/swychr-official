@@ -1,9 +1,15 @@
-import { onMounted, onUnmounted } from 'vue'
+import { onMounted, onUnmounted, watch, nextTick } from 'vue'
+import { useRoute } from 'vue-router'
 
 export function useReveal() {
+  const route = useRoute()
   let observer: IntersectionObserver | null = null
+  let fallbackTimer: number | null = null
 
-  onMounted(() => {
+  const observeElements = () => {
+    observer?.disconnect()
+    if (fallbackTimer) window.clearTimeout(fallbackTimer)
+
     observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -29,13 +35,34 @@ export function useReveal() {
           }
         })
       },
-      { threshold: 0.12 },
+      { threshold: 0.01, rootMargin: '0px 0px -20px 0px' },
     )
 
-    document.querySelectorAll('.rv, [data-n]').forEach((el) => observer?.observe(el))
+    document.querySelectorAll('.rv:not(.in), [data-n]').forEach((el) => {
+      observer?.observe(el)
+    })
+
+  
+    fallbackTimer = window.setTimeout(() => {
+      document.querySelectorAll('.rv:not(.in)').forEach((el) => {
+        el.classList.add('in')
+      })
+    }, 800)
+  }
+
+  onMounted(() => {
+    nextTick(observeElements)
   })
+
+  watch(
+    () => route.fullPath,
+    () => {
+      nextTick(observeElements)
+    },
+  )
 
   onUnmounted(() => {
     observer?.disconnect()
+    if (fallbackTimer) window.clearTimeout(fallbackTimer)
   })
 }

@@ -8,11 +8,12 @@ import CtaBanner from '../components/CtaBanner.vue'
 useReveal()
 
 const wallets = [
-  { label: 'pUSD', balance: '$4,820.50' },
-  { label: 'USDC', balance: '$3,140.00' },
-  { label: 'USDT', balance: '$1,680.50' },
-  { label: 'EUR IBAN', balance: '€4,420.15' },
-  { label: 'USD ACH', balance: '$4,820.50' },
+  { label: 'USD ACH', balance: '$1.00' },
+  { label: 'pUSD', balance: '$1.00' },
+  { label: 'USDC', balance: '$1.00' },
+  { label: 'USDT', balance: '$1.00' },
+  { label: 'EUR IBAN', balance: '€0.92' },
+  { label: 'GBP', balance: '£0.79' },
 ]
 
 const activeWallet = ref(wallets[0]!)
@@ -174,7 +175,7 @@ const comparisonRows = [
       </div>
     </section>
 
-    <!-- 2. Animated Stats Band -->
+    
     <div class="band">
       <div class="w grid g4 stats-band-grid">
         <div class="rv">
@@ -196,7 +197,7 @@ const comparisonRows = [
       </div>
     </div>
 
-    <!-- 3. Six Pillars Bento Grid -->
+   
     <section class="alt">
       <div class="w">
         <p class="eb rv">Product engine</p>
@@ -221,7 +222,7 @@ const comparisonRows = [
       </div>
     </section>
 
-    <!-- 4. Use Cases -->
+   
     <section class="ucs">
       <div class="w">
         <p class="eb rv">Use cases</p>
@@ -244,7 +245,7 @@ const comparisonRows = [
       </div>
     </section>
 
-    <!-- 5. Security -->
+
     <section class="dk">
       <div class="w">
         <p class="eb rv">Security</p>
@@ -266,11 +267,11 @@ const comparisonRows = [
       </div>
     </section>
 
-    <!-- 6. Comparison Table -->
+
     <section>
       <div class="w">
         <p class="eb rv">Compare</p>
-        <h2 class="rv">Why Swychr wins</h2>
+        <h2 class="rv">Why SwyChr wins</h2>
         <p class="sub rv">Traditional banks vs. legacy apps vs. the super-wallet.</p>
 
         <div class="tw rv">
@@ -280,7 +281,7 @@ const comparisonRows = [
                 <th>Features</th>
                 <th>Traditional Banks</th>
                 <th>Legacy Remittance Apps</th>
-                <th>Swychr Super-Wallet</th>
+                <th>SwyChr Super-Wallet</th>
               </tr>
             </thead>
             <tbody>
@@ -296,7 +297,7 @@ const comparisonRows = [
       </div>
     </section>
 
-    <!-- 7. Final CTA -->
+
     <CtaBanner />
   </div>
 </template>

@@ -19,7 +19,7 @@ const services = [
         <p class="eb rv">Status</p>
         <h1 class="rv"><span class="dot"></span>All systems <span class="gv">operational</span></h1>
         <p class="lead rv" style="margin-left: auto; margin-right: auto">
-          Live status of Swychr services.
+          Live status of SwyChr services.
         </p>
       </div>
     </section>

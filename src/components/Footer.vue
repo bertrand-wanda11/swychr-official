@@ -7,7 +7,7 @@ import { FOOTER_COLUMNS } from '../data/swychrData'
   <footer class="dk">
     <div class="w">
       <RouterLink class="logo" to="/">
-        <img alt="Swychr" src="/images/logo-white.png" />
+        <img alt="SwyChr" src="/images/logo-white.png" />
       </RouterLink>
 
       <div class="fc">
@@ -30,18 +30,18 @@ import { FOOTER_COLUMNS } from '../data/swychrData'
       </div>
 
       <p>
-        Swychr is a consumer technology product powered by The Swych Group Inc. (TSG). Visit
+        SwyChr is a consumer technology product powered by The SwyCh Group Inc. (TSG). Visit
         <a
           href="https://theswychgroup.io"
           target="_blank"
           rel="noopener noreferrer"
           style="color: var(--gold)"
         >
-          theswychgroup.io ↗
+          TheSwyChgroup.io ↗
         </a>
       </p>
       <p style="margin-top: 10px; font-size: 13px">
-        © 2026 Swychr. All rights reserved. Swychr is a technology platform and not a depository
+        © 2026 SwyChr. All rights reserved. SwyChr is a technology platform and not a depository
         bank; banking and remittance services are provided by licensed partners and regulated
         cooperative entities.
       </p>

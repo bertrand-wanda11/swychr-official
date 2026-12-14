@@ -13,7 +13,7 @@ useReveal()
         style="width: 380px; height: 380px; background: #8312aa; right: -80px; top: -60px"
       ></div>
       <div class="w" style="position: relative">
-        <p class="eb rv">About Swychr</p>
+        <p class="eb rv">About SwyChr</p>
         <h1 class="rv" style="max-width: 860px">Financial freedom <span class="g">for all.</span></h1>
         <p class="lead rv">
           A consumer and digital-first e-wallet built for people moving money across emerging
@@ -125,9 +125,9 @@ useReveal()
         <p class="eb rv">Our dream team</p>
         <h2 class="rv">Powered by three hubs, one goal.</h2>
         <p class="sub rv">
-          Beyond the boardroom, Swychr is powered by a dedicated team across our hubs in Delaware
+          Beyond the boardroom, SwyChr is powered by a dedicated team across our hubs in Delaware
           (USA), Buea (Cameroon), and Kigali (Rwanda). From our B2B Sales Leads to our Junior Web
-          Developers, every member of the Swychr team is committed to one goal: financial freedom
+          Developers, every member of the SwyChr team is committed to one goal: financial freedom
           for all.
         </p>
         <div class="grid g3">

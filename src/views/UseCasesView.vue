@@ -17,7 +17,7 @@ const currentStory = computed(() => USE_CASES[activeIndex.value]!)
       <div class="w">
         <p class="eb rv">Use cases</p>
         <h1 class="rv">Real-world <span class="gv">stories</span></h1>
-        <p class="lead rv">See how people like you use Swychr every day.</p>
+        <p class="lead rv">See how people like you use SwyChr every day.</p>
 
         <div class="vt rv">
           <div class="tabs" role="tablist">

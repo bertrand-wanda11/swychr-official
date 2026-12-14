@@ -37,7 +37,7 @@ export const PRODUCTS: ProductPillar[] = [
     gradient: '#8312aa,#27053a',
     headline: 'Send, receive, and hold dollars without bank hurdles',
     description:
-      'Protect your hard-earned wealth from local currency devaluation. Hold dollar-backed stablecoins (USDC, USDT, and pUSD) in a high-speed wallet. Send funds instantly to any Swychr user globally using just their tag or phone number—free and sub-second.',
+      'Protect your hard-earned wealth from local currency devaluation. Hold dollar-backed stablecoins (USDC, USDT, and pUSD) in a high-speed wallet. Send funds instantly to any SwyChr user globally using just their tag or phone number—free and sub-second.',
     bullets: [
       'Instant internal P2P transfers across borders',
       'On-chain deposits and withdrawals on Base, Polygon, Tron, Arbitrum, Ethereum, Solana',
@@ -63,11 +63,11 @@ export const PRODUCTS: ProductPillar[] = [
   {
     id: 'accounts',
     name: 'Multi-Currency Virtual Accounts',
-    icon: '$€£',
+    icon: '£$€',
     gradient: '#670e88,#ae65c8',
     headline: 'Get paid like a local in 5+ global currencies',
     description:
-      'No more losing 10% to intermediary correspondent banks or waiting a week for wire transfers. Swychr issues dedicated, named receiving accounts to collect payments worldwide.',
+      'No more losing 10% to intermediary correspondent banks or waiting a week for wire transfers. SwyChr issues dedicated, named receiving accounts to collect payments worldwide.',
     bullets: [
       'USD: ACH & FedWire routing numbers',
       'EUR: dedicated SEPA IBAN',
@@ -129,7 +129,7 @@ export const USE_CASES: UseCaseStory[] = [
     name: 'Freelancers & Remote Workers',
     emoji: '💻',
     quote:
-      'I do UX design for clients in London and New York from Douala. Traditional wire transfers took 5 days and cost me up to $45 in fees. With Swychr, my clients pay my dedicated EUR and USD virtual accounts, and I off-ramp directly to my MTN Mobile Money in under two minutes.',
+      'I do UX design for clients in London and New York from Douala. Traditional wire transfers took 5 days and cost me up to $45 in fees. With SwyChr, my clients pay my dedicated EUR and USD virtual accounts, and I off-ramp directly to my MTN Mobile Money in under two minutes.',
     tools: ['accounts', 'cards', 'bridge'],
     keyTools: ['Virtual Foreign IBANs', 'Instant USD Cards for SaaS tools', 'Mobile Money Off-ramp'],
   },
@@ -138,7 +138,7 @@ export const USE_CASES: UseCaseStory[] = [
     name: 'Cross-Border Families & Diaspora',
     emoji: '🏡',
     quote:
-      'Sending money back home used to mean queuing at an agent desk and paying predatory FX spreads. With Swychr, I convert my salary into stablecoins, send to my family via P2P for free, and pay my parents’ electricity and utility bills directly from the app.',
+      'Sending money back home used to mean queuing at an agent desk and paying predatory FX spreads. With SwyChr, I convert my salary into stablecoins, send to my family via P2P for free, and pay my parents’ electricity and utility bills directly from the app.',
     tools: ['wallet', 'utilities', 'bridge'],
     keyTools: ['Free P2P Remittance', '125+ Country Bill Payment', 'Telco Airtime Top-ups'],
   },
@@ -147,7 +147,7 @@ export const USE_CASES: UseCaseStory[] = [
     name: 'Digital Nomads & Global Travelers',
     emoji: '✈️',
     quote:
-      'Traveling across Africa and Europe is complicated when your domestic card gets blocked abroad. I generate a Swychr USD card, add it to my Apple Watch, and tap to pay for hotels, Uber, and coffee across Lisbon, Nairobi, and Kigali without foreign transaction penalties.',
+      'Traveling across Africa and Europe is complicated when your domestic card gets blocked abroad. I generate a SwyChr USD card, add it to my Apple Watch, and tap to pay for hotels, Uber, and coffee across Lisbon, Nairobi, and Kigali without foreign transaction penalties.',
     tools: ['cards', 'wallet', 'bridge'],
     keyTools: ['Contactless Virtual Cards (Apple/Google Pay)', 'Multi-chain on-ramps'],
   },
@@ -156,7 +156,7 @@ export const USE_CASES: UseCaseStory[] = [
     name: 'Digital Savers & Web3 Traders',
     emoji: '📈',
     quote:
-      'Local inflation was eating away at my cash savings. I use Swychr to hold my emergency fund in digital dollars, collect daily yield on my stablecoin balance, and bridge funds across Arbitrum and Base without complex Web3 wallet setups.',
+      'Local inflation was eating away at my cash savings. I use SwyChr to hold my emergency fund in digital dollars, collect daily yield on my stablecoin balance, and bridge funds across Arbitrum and Base without complex Web3 wallet setups.',
     tools: ['earn', 'wallet'],
     keyTools: ['High-Yield Stablecoin Vaults', 'Multi-Chain Wallet', 'pUSD Storage'],
   },
@@ -223,7 +223,7 @@ export const FAQS: FaqItem[] = [
   {
     category: 'Cards',
     question: 'Can I add my card to Apple Pay or Google Wallet?',
-    answer: 'Yes. Swychr USD virtual cards are contactless-ready for both.',
+    answer: 'Yes. SwyChr USD virtual cards are contactless-ready for both.',
   },
   {
     category: 'Cards',
@@ -243,9 +243,9 @@ export const FAQS: FaqItem[] = [
   },
   {
     category: 'Safety',
-    question: 'Is Swychr a bank?',
+    question: 'Is SwyChr a bank?',
     answer:
-      'No. Swychr is a technology platform; banking and remittance services are provided by licensed partners and regulated cooperative entities.',
+      'No. SwyChr is a technology platform; banking and remittance services are provided by licensed partners and regulated cooperative entities.',
   },
   {
     category: 'Safety',
@@ -269,7 +269,7 @@ export const LEGAL_DOCS: Record<string, LegalDoc> = {
   terms: {
     title: 'Terms of Service',
     sections: [
-      'Using Swychr',
+      'Using SwyChr',
       'Accounts & eligibility',
       'Fees & limits',
       'Prohibited activity',
@@ -291,7 +291,7 @@ export const LEGAL_DOCS: Record<string, LegalDoc> = {
 
 export const FOOTER_COLUMNS = [
   {
-    heading: 'Product',
+    heading: 'Services',
     links: [
       { label: 'Stablecoin E-Wallet', to: '/wallet' },
       { label: 'Virtual USD Cards', to: '/cards' },

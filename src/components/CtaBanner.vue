@@ -8,7 +8,7 @@ import { RouterLink } from 'vue-router'
       <div class="cta">
         <h2>Ready to Experience Borderless Finance?</h2>
         <p>
-          Join 70,000+ ambitious individuals and global digital businesses who trust Swychr to move,
+          Join 70,000+ ambitious individuals and global digital businesses who trust SwyChr to move,
           spend, and grow their money without boundaries.
         </p>
       <div class="row">
@@ -28,14 +28,13 @@ import { RouterLink } from 'vue-router'
   >
     Get it on Google Play
   </a>
-  <a
-    class="btn o"
-    href="https://app.swychr.com"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Open Web App in Browser
-  </a>
+<a
+          class="btn o"
+          href="#"
+          @click.prevent
+        >
+          Open Web App in Browser
+        </a>
 </div>
       </div>
     </div>

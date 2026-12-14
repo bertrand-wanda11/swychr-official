@@ -15,7 +15,7 @@ useReveal()
         <h1 class="rv" style="max-width: 820px">
           One wallet. <span class="gv">Six powerful pillars.</span>
         </h1>
-        <p class="lead rv">Explore everything Swychr does for your money.</p>
+        <p class="lead rv">Explore everything SwyChr does for your money.</p>
 
         <div v-for="(p, i) in PRODUCTS" :key="p.id" class="zz">
           <div class="rv">

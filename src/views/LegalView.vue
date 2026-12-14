@@ -43,12 +43,12 @@ const scrollToSection = (id: string) => {
         <template v-for="(sec, i) in doc.sections" :key="sec">
           <h3 :id="`s${i}`" class="rv">{{ sec }}</h3>
           <p class="rv">
-            Placeholder: final wording to be supplied by Swychr’s legal and compliance team.
+            Placeholder: final wording to be supplied by SwyChr’s legal and compliance team.
           </p>
         </template>
 
         <p class="rv" style="margin-top: 30px">
-          Swychr is a technology platform and not a depository bank; banking and remittance services
+          SwyChr is a technology platform and not a depository bank; banking and remittance services
           are provided by licensed partners and regulated cooperative entities.
         </p>
       </div>

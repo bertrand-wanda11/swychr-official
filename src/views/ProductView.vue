@@ -77,7 +77,7 @@ const relatedProducts = computed(() =>
 
     <section>
       <div class="w">
-        <h2 class="rv">Explore more of Swychr</h2>
+        <h2 class="rv">Explore more of SwyChr</h2>
         <div class="grid g3" style="margin-top: 24px">
           <RouterLink
             v-for="(r, i) in relatedProducts"
