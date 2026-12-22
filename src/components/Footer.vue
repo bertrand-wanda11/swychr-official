@@ -64,7 +64,7 @@ import { FOOTER_COLUMNS } from '../data/swychrData'
   </p>
 
   <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 14px;">
-    <img src="/images/CFIA.jpg" alt="CFIA Corporate Member" style="height: 44px; width: auto; border-radius: 6px;" />
+    <img src="/images/CFIA.png" alt="CFIA Corporate Member" style="height: 44px; width: auto; border-radius: 6px;" />
     <span style="font-size: 12px; color: rgba(255,255,255,0.6);">© 2026 SwyChr. All rights reserved.</span>
   </div>
 </div>
